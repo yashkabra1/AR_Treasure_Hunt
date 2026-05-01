@@ -1,0 +1,18 @@
+# Unity folders to ignore
+Library/
+Temp/
+Build/
+Builds/
+Logs/
+UserSettings/
+obj/
+
+# Build files
+*.apk
+*.aab
+*.so
+*.aar
+
+# OS files
+.DS_Store
+Thumbs.db
